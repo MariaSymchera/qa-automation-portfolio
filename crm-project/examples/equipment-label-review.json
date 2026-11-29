@@ -1,0 +1,25 @@
+{
+  "sample_type": "synthetic; not an API response",
+  "job_id": "DEMO-1042",
+  "suggested_fields": {
+    "brand": {
+      "value": "Example Appliance",
+      "review_status": "pending"
+    },
+    "model": {
+      "value": "DEMO-RF-100",
+      "review_status": "pending"
+    },
+    "serial": {
+      "value": null,
+      "review_status": "manual_entry_required",
+      "reason": "Characters are ambiguous"
+    }
+  },
+  "review": {
+    "status": "pending",
+    "confirmed_by": null,
+    "saved_to_equipment_record": false
+  },
+  "rule": "Model must be confirmed before saving. Preserve original suggestions separately from reviewed values."
+}

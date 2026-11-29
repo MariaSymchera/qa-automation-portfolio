@@ -1,0 +1,8 @@
+{
+  "sample_type": "synthetic; no inference performed",
+  "recognized_text": "Unable to open item",
+  "confidence": 0.76,
+  "required_confidence": 0.9,
+  "decision": "REVIEW_REQUIRED",
+  "note": "Confidence is illustrative and engine-specific; OCR text alone does not confirm the cause of a failure."
+}

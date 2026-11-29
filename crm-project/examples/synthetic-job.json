@@ -1,0 +1,26 @@
+{
+  "sample_type": "synthetic",
+  "job_id": "DEMO-1042",
+  "customer": {
+    "display_name": "Demo Customer",
+    "contact_reference": "DEMO-CONTACT-01"
+  },
+  "service_location": "Fictional demo location",
+  "issue": "Refrigerator does not maintain the expected temperature",
+  "equipment": {
+    "brand": "Example Appliance",
+    "model": "DEMO-RF-100"
+  },
+  "visit": {
+    "status": "assigned",
+    "technician_id": "DEMO-TECH-01"
+  },
+  "charges_cents": {
+    "service_fee": 7000,
+    "labor": 20000,
+    "parts": 10000
+  },
+  "payments_cents": {
+    "deposit": 15000
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "images": 4,
+  "correct_identifiers_ignoring_whitespace": 8,
+  "total_input_tokens": 10920,
+  "total_output_tokens": 215,
+  "estimated_cost_usd_from_actual_tokens": 0.009157499999999999,
+  "billing_note": "Computed from actual response usage at $0.75/1M input and $4.50/1M output; not an account invoice.",
+  "scope": "Four original uploaded photos, one request each, image detail high; no production CRM code or stored records modified.",
+  "results": [
+    {
+      "photo": "IMG_2801.jpeg",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 3126,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 53,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3179
+      },
+      "seconds": 6.891,
+      "expected": {
+        "model": "PFS22SISDSS",
+        "serial": "[REDACTED]"
+      },
+      "reading": {
+        "brand": "General Electric Company",
+        "model": "PFS22SISDSS",
+        "serial": "[REDACTED]",
+        "uncertain_fields": [],
+        "notes": "Model read from 'MODEL NO.' line; serial read from 'SER NO.' line."
+      },
+      "cost_usd_at_current_standard_rates": 0.002583,
+      "correct_ignoring_whitespace": 2
+    },
+    {
+      "photo": "IMG_2802.jpeg",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 3054,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 56,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3110
+      },
+      "seconds": 1.677,
+      "expected": {
+        "model": "GDM-43F",
+        "serial": "[REDACTED]"
+      },
+      "reading": {
+        "brand": "True",
+        "model": "GDM-43F",
+        "serial": "[REDACTED]",
+        "uncertain_fields": [],
+        "notes": "MODEL read from the MODEL line. SERIAL read from CABINET SERIAL NUMBER. Refrigerant/unit identifiers and electrical specs were ignored."
+      },
+      "cost_usd_at_current_standard_rates": 0.0025425,
+      "correct_ignoring_whitespace": 2
+    },
+    {
+      "photo": "IMG_2803.jpeg",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 2370,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 54,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2424
+      },
+      "seconds": 1.506,
+      "expected": {
+        "model": "PSC23MGPA BB",
+        "serial": "[REDACTED]"
+      },
+      "reading": {
+        "brand": "General Electric",
+        "model": "PSC23MGPA BB",
+        "serial": "[REDACTED]",
+        "uncertain_fields": [],
+        "notes": "MODEL No. appears as PSC23MGPA BB. SERIAL No. appears as [REDACTED]."
+      },
+      "cost_usd_at_current_standard_rates": 0.0020205,
+      "correct_ignoring_whitespace": 2
+    },
+    {
+      "photo": "IMG_2804.jpeg",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "status": "completed",
+      "usage": {
+        "input_tokens": 2370,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 52,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 2422
+      },
+      "seconds": 1.089,
+      "expected": {
+        "model": "WED5605MW0",
+        "serial": "[REDACTED]"
+      },
+      "reading": {
+        "brand": "Whirlpool",
+        "model": "WED5605MW0",
+        "serial": "[REDACTED]",
+        "uncertain_fields": [],
+        "notes": "Model read from MOD field; serial read from SER field. TYPE and electrical ratings ignored."
+      },
+      "cost_usd_at_current_standard_rates": 0.0020115,
+      "correct_ignoring_whitespace": 2
+    }
+  ],
+  "publication_note": "Sanitized public copy: serial identifiers removed from expected and extracted values. Images have opaque serial/barcode masks. Results were recorded before redaction; no new inference performed."
+}

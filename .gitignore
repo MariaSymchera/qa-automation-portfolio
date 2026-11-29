@@ -1,0 +1,20 @@
+# Local/private material must never be added to the showcase.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.ipa
+*.apk
+*.aab
+*.pt
+*.onnx
+node_modules/
+target/
+__pycache__/
+.DS_Store
+.idea/
+.vscode/
+private/
