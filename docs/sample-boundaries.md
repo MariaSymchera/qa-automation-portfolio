@@ -7,7 +7,7 @@ All code in this edition was independently authored as illustrative portfolio ma
 - Fictional application identifiers, labels, records, and report results.
 - Screen/page excerpts and small decision/calculation functions.
 - Case studies describing engineering experience and business workflow concerns.
-- User-supplied evidence: four redacted equipment-label photographs, a sanitized archived extraction report, an anonymized invoice PDF and preview, and a redacted YOLO confidence screenshot.
+- User-supplied evidence: four redacted equipment-label photographs, a sanitized archived extraction report, an anonymized invoice PDF and preview, a redacted YOLO confidence screenshot, and a cropped live-stream player error.
 
 ## Outside scope
 
@@ -28,7 +28,7 @@ The public CRM images are copies of original test photographs with opaque masks 
 
 The invoice is an anonymized copy of a historical QA output. PDF redactions remove the original bill-to and business identities, contact line and trace identifiers; demonstration labels replace those fields. Its preview is rendered from the sanitized PDF. Charges and test workflow fields remain. No production customer database is included.
 
-The selected YOLO screenshot has its application call ID obscured and its top application header cropped out. Confidence and bounding-box results are unchanged. No new inference was performed on redacted images. The training collage, validation table and live-stream screenshot are not included.
+The selected YOLO screenshot has its application call ID obscured and its top application header cropped out. Confidence and bounding-box results are unchanged. No new inference was performed on redacted images. A separate cropped player screenshot illustrates a live-stream startup error; participant names, scores, application header and navigation are excluded. The training collage, validation table and full live-stream application screenshot are not included.
 
 These statements describe the current published snapshot. The reachable main history was replaced with a sanitized snapshot. Older commits remain retrievable by their hashes despite being absent from branch history. Removing those cached or unreachable objects requires GitHub-side cleanup; neither file replacement nor a force-push establishes complete erasure.
 

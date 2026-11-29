@@ -13,6 +13,12 @@ These independent examples use fictional routes and a generic page model.
 | [LinkHealthChecker.java](examples/LinkHealthChecker.java) | Use HEAD first, fall back for 405/501, retain the final URI and method |
 | [video-readiness.js](examples/video-readiness.js) | Distinguish playback progress from loading, buffering and media errors |
 
+## Recorded player error
+
+![Cropped player startup error](assets/live-stream-error.png)
+
+*The player displays a live-stream startup error. The publication crop removes the participant name, scores, application header and navigation. It illustrates the error state only; it does not prove the failure cause or that an automated black-frame check ran.*
+
 ## Link health
 
 The HTTP example follows normal redirects and bounds connect/request duration. A successful response means that the endpoint responded successfully to that method, not that its UI is correct. A 401 or 403 is retained as an HTTP result; it is not automatically interpreted as a broken link. Transport failures have no fabricated HTTP status.

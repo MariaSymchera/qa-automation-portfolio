@@ -26,3 +26,4 @@
 | `crm-project/assets/qa-invoice.pdf` | Anonymized historical QA output | Identity and contacts removed; not a payment request |
 | `crm-project/assets/qa-invoice-preview.png` | PDF rendering | Preview rendered from the anonymized PDF |
 | `mobile-automation/assets/yolo-error-confidence.png` | Recorded detection screenshot | Call ID masked; one detection, not a benchmark |
+| `web-automation/assets/live-stream-error.png` | Cropped recorded player error | Participant name, scores, header and navigation excluded; not root-cause evidence |
